@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010050-C634-ErdosSmoothSummandsCubeRoot",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "67b44ec30e0aeb30aaa0672a5b2ccd7a2e1047cd358bd55bf1da041ddf78403d",
+      "source": {
+        "revision": "b4fd7a281e22cef3c44695d4ff6f0689b7f6c876",
+        "path": "README.md",
+        "sha256": "fb94a8c866d7660f231972711ed71418f838447a72ee6f024639a983f4befb32",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 272, final paragraph, beginning “(4) is related to another old conjecture of mine”. The specialization at alpha equal to three gives the strict cube-root bound.",
+        "prior_credit": "Paul Erdős posed the conjecture. Antal Balog’s 1989 theorem gives, for all sufficiently large integers, two summands greater than one whose prime factors satisfy a smaller fixed exponent. K. Ramachandra’s review states the theorem and identifies the one-third case."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a threshold $N$ such that every integer $n>N$ can be written as $n=a+b$ with all prime divisors of $ab$ strictly less than $\\sqrt[3]{n}$?\n\nBalog proved the stronger eventual bound with exponent $\\frac{4}{9\\sqrt{e}}+\\delta$ for each $\\delta>0$. Choosing $\\delta$ so that the exponent is below $\\frac13$ yields the strict cube-root bound.",
+          "title": "Erdős’s cube-root conjecture for sums of two smooth integers",
+          "value": "The target fixes the strict cube-root cutoff and the range of integers in Erdős’s question. It gives the literature proof a precise statement to verify."
+        },
+        "zh": {
+          "statement": "是否存在阈值 $N$，使得每个整数 $n>N$ 都能写成 $n=a+b$，且 $ab$ 的每个素因子都严格小于 $\\sqrt[3]{n}$？\n\nBalog 证明，对每个 $\\delta>0$，指数为 $\\frac{4}{9\\sqrt{e}}+\\delta$ 的上界对所有充分大的整数成立。取足够小的 $\\delta$，使该指数小于 $\\frac13$，便得到严格的立方根界。",
+          "title": "埃尔德什关于两个光滑数之和的立方根猜想",
+          "value": "该目标固定了 Erdős 提问中的严格立方根界和整数范围，为核验已有文献证明提供了确切命题。"
+        }
+      }
+    }
+  }
 }
