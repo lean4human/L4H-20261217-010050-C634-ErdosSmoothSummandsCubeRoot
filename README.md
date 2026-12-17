@@ -1,3 +1,21 @@
+# Erdős’s cube-root conjecture for sums of two smooth integers
+
+## Original statement
+
+Is there a threshold $N$ such that every integer $n>N$ can be written as $n=a+b$ with all prime divisors of $ab$ strictly less than $\sqrt[3]{n}$?
+
+Balog proved the stronger eventual bound with exponent $\frac{4}{9\sqrt{e}}+\delta$ for each $\delta>0$. Choosing $\delta$ so that the exponent is below $\frac13$ yields the strict cube-root bound.
+
+## Source or original work
+
+Paul Erdős, Problems and results on consecutive integers (1976), printed page 272, final paragraph after equation (4), specialized to alpha equal to three. Erdős Problems lists the cube-root case under Problem 334.
+
+## Definitions and assumptions
+
+The two summands are positive integers. The restriction on prime divisors is vacuous for a summand equal to one.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
